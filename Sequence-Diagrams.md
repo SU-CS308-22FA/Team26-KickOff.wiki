@@ -1,3 +1,7 @@
+#UCG Diagram
+
+![UCG drawio](https://user-images.githubusercontent.com/74357615/203448365-afe6e428-30bd-48bf-a21c-be1d3570517e.png)
+
 # Sermet Özgü 28479
 
 ### User Story #4  
