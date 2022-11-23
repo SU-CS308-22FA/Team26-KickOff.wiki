@@ -30,8 +30,10 @@ As a user, I want to see match statistics, such as passes, result, fauls etc. so
 
 # Berkay Barış Turan - 28132
 
+### User Story #9
+As a user, I want the see the teams by clicking on "Teams" button on the navigation bar.
 ![sequenceDiagram-teamPage drawio](https://user-images.githubusercontent.com/74357615/203448477-91c76e3c-1030-45a3-9e97-c82d582f47c2.png)
 
+### User Story #10
+As a user, I want the see the players by filtering with respect to their team names by clicking on "Players" button on the navigation bar and searching for that team.
 ![sequenceDiagram-playerPage drawio](https://user-images.githubusercontent.com/74357615/203448498-f90703d3-07a2-48eb-a8d1-fbeaabf39746.png)
-
-
