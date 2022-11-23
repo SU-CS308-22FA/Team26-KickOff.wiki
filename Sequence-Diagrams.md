@@ -28,5 +28,10 @@ As a user, I want to see match statistics, such as passes, result, fauls etc. so
 
 ![matchesDiagram_Ali Özgün Akyüz_27907](https://user-images.githubusercontent.com/74357615/203447368-4a7c8093-0535-406a-b3e2-9145d05d9a4b.png)
 
+# Berkay Barış Turan - 28132
+
+![sequenceDiagram-teamPage drawio](https://user-images.githubusercontent.com/74357615/203448477-91c76e3c-1030-45a3-9e97-c82d582f47c2.png)
+
+![sequenceDiagram-playerPage drawio](https://user-images.githubusercontent.com/74357615/203448498-f90703d3-07a2-48eb-a8d1-fbeaabf39746.png)
 
 
